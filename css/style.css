@@ -1,0 +1,30 @@
+main,.navbar .container{max-width:860px}
+.qcard h2{font-size:1.05rem}
+.trick{border-left:4px solid var(--bs-warning);padding:.35rem .75rem;background:var(--bs-warning-bg-subtle)}
+pre{background:#1e1e2e;color:#e6e6f0;padding:.9rem;border-radius:.5rem;font-size:.82rem;overflow:auto}
+.qcard.known{border-color:var(--bs-success)}
+
+/* Small-screen layout */
+@media (max-width: 576px) {
+  .navbar .container,
+  main.container {
+    padding-left: .75rem;
+    padding-right: .75rem;
+  }
+
+  .navbar .container { gap: .65rem !important; }
+  .navbar-brand { font-size: 1.1rem; }
+  #cats { flex-wrap: nowrap !important; overflow-x: auto; padding-bottom: .25rem; scrollbar-width: thin; }
+  #cats > * { flex: 0 0 auto; }
+
+  main.container { padding-top: .75rem !important; }
+  main > .d-flex { gap: .45rem !important; }
+  #recall, #shuffle, #weak { font-size: .78rem; padding: .35rem .5rem; }
+  #count { width: 100%; margin-left: 0 !important; }
+
+  .qcard { margin-bottom: .75rem; }
+  .qcard .card-body { padding: .85rem; }
+  .qcard h2 { font-size: 1rem; line-height: 1.35; }
+  .qcard p, .qcard li { overflow-wrap: anywhere; }
+  pre { max-width: 100%; padding: .7rem; font-size: .75rem; white-space: pre; }
+}
