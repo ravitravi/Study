@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interview Recall - C#, .NET, SQL</title>
+<link href="vendor/bootstrap.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar bg-body-tertiary sticky-top border-bottom">
+ <div class="container flex-column align-items-stretch gap-2">
+  <div class="d-flex justify-content-between align-items-center">
+   <span class="navbar-brand fw-bold mb-0">Interview Recall</span>
+   <button id="theme" class="btn btn-sm btn-outline-secondary">Dark / Light</button>
+  </div>
+  <input id="search" type="search" class="form-control" placeholder="Search: join, async, SOLID...">
+  <div id="cats" class="d-flex gap-2 flex-wrap"></div>
+ </div>
+</nav>
+<main class="container py-3">
+ <div class="d-flex gap-2 flex-wrap align-items-center mb-2">
+  <button id="recall" class="btn btn-sm btn-warning">Recall mode: Off</button>
+  <button id="shuffle" class="btn btn-sm btn-outline-primary">Shuffle</button>
+  <button id="weak" class="btn btn-sm btn-outline-danger">Show not-yet-known only</button>
+  <span id="count" class="ms-auto small text-body-secondary"></span>
+ </div>
+ <div class="progress mb-3"><div id="bar" class="progress-bar bg-success"></div></div>
+ <div id="list"></div>
+</main>
+<script src="vendor/bootstrap.bundle.min.js"></script>
+<script src="js/csharp.js"></script>
+<script src="js/dotnet-sql.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
